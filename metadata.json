@@ -1,0 +1,8 @@
+{
+  "name": "GharKaZaiqa — Pakistan Homemade Food Marketplace",
+  "description": "Discover fresh, traditional, and cultural homemade Pakistani food cooked by verified women home chefs across Quetta, Karachi, Lahore, Islamabad, and all major cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
