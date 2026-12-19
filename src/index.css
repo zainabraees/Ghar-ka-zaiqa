@@ -1,4 +1,4 @@
-/* @import "tailwindcss";
+@import "tailwindcss";
 
 @layer base {
   :root {
@@ -37,7 +37,7 @@
 
 .text-balance {
   text-wrap: balance;
-} */
+}
 
 
 
